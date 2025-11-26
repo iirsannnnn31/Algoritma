@@ -1,0 +1,17 @@
+#Nama : Irsan
+#Nim : D0425301
+#Prodi : Sistem Informasi
+#Matakuliah : Pemrograman Dasar
+
+#Perbedaan antara Tuple dan List
+#Tuple bersifat immutable tidak dapat diubah Tuple menggunakan ()
+List bersifat mutable dapat diubah Tuple menggunakan []
+
+#Contoh penggunaan mutable 
+warna_kesukaan_saya:("putih","biru","hijau")
+print("warna","putih")
+print("warna pertama:","warna[0]")
+
+#Contoh penggunaan List
+buah_kesukaan_saya:["apel","mangga","pisang"]
+print ("buah_kesukaan_saya[apel]","buah_kesukaan_saya[mangga]","buah_kesukaan_saya[pisang]")
