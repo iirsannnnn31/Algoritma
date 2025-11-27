@@ -7,7 +7,7 @@
 #Tuple bersifat immutable tidak dapat diubah Tuple menggunakan ()
 List bersifat mutable dapat diubah Tuple menggunakan []
 
-#Contoh penggunaan mutable 
+#Contoh penggunaan Tuple
 warna_kesukaan_saya:("putih","biru","hijau")
 print("warna","putih")
 print("warna pertama:","warna[0]")
